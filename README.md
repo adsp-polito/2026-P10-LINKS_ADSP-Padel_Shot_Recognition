@@ -24,6 +24,7 @@ shot labels.
 |---|---|
 | `LINKS_ADSP-Padel_Shot_Recognition.pdf` | Project proposal by LINKS Foundation |
 | `Checkpoints/C1/` | Checkpoint 1 deck (design phase), PDF and PowerPoint |
+| `Checkpoints/C2/` | Checkpoint 2 deck (data cleaning, model, baselines), PDF and PowerPoint |
 
 ## Team
 
